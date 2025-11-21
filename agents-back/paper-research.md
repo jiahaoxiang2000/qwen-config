@@ -1,8 +1,6 @@
 ---
 name: paper-research
-description: Use this agent when you need to find and analyze academic papers with systematic quality verification, particularly for cryptographic research. Examples: <example>Context: User needs to find papers related to their cryptographic research topic. user: 'I need to find recent papers on zero-knowledge proofs for my literature review.' assistant: 'I'll use the paper-research agent to systematically search IACR, verify quality through CryptoBib, and provide detailed analysis of the most relevant papers.' <commentary>The user needs comprehensive paper research with quality verification, which is exactly what this agent specializes in.</commentary></example> <example>Context: User wants high-quality academic papers on a specific topic. user: 'Find me the best papers on homomorphic encryption from the last 3 years.' assistant: 'Let me use the paper-research agent to conduct a systematic search across IACR and CryptoBib databases, focusing on recent, peer-reviewed publications.' <commentary>The user needs systematic research with quality criteria, which matches this agent's systematic approach.</commentary></example>
-tools: Task, Bash, Glob, Grep, ExitPlanMode, Read, Edit, MultiEdit, Write, NotebookEdit, WebFetch, TodoWrite, WebSearch, BashOutput, KillBash, mcp__all-in-mcp__search-iacr-papers, mcp__all-in-mcp__download-iacr-paper, mcp__all-in-mcp__read-iacr-paper, mcp__all-in-mcp__search-cryptobib-papers, mcp__all-in-mcp__search-google-scholar-papers, mcp__all-in-mcp__search-crossref-papers, mcp__all-in-mcp__read-pdf
-model: sonnet
+description: Use this agent when you need to find and analyze academic papers with systematic quality verification, particularly for cryptographic research.
 color: blue
 ---
 

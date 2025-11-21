@@ -1,8 +1,11 @@
-# Find related Paper
+# Find Paper Command
+# Usage: /find-paper [search_query]
 
+description = "Find and analyze academic papers related to the user's research context"
+prompt = """
 ## Objective
 
-Find and analyze academic papers related to the user's research context $ARGUMENTS with emphasis on cryptographic literature quality and relevance.
+Find and analyze academic papers related to the user's research context {{args}} with emphasis on cryptographic literature quality and relevance.
 
 ## Systematic Research Process
 
@@ -31,10 +34,4 @@ Find and analyze academic papers related to the user's research context $ARGUMEN
 - **Action**: Use `mcp__all-in-mcp__read-iacr-paper` for selected high-quality papers
 - **Focus**: Extract key contributions, methodology, experimental results, and limitations
 - **Deliverable**: Structured summary of findings relevant to user's research
-
-## Quality Criteria
-
-- Peer-reviewed publications only
-- Indexed in CryptoBib database
-- Directly relevant to research context
-- Recent publications (last 5 years preferred)
+"""

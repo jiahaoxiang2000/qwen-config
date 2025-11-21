@@ -1,8 +1,6 @@
 ---
 name: academic-search
-description: Use this agent when you need to search for academic papers across multiple platforms and get comprehensive, well-organized results. Examples: <example>Context: User wants to find papers on a broad research topic across different academic databases. user: 'I need to search for papers on machine learning in cybersecurity across different academic databases.' assistant: 'I'll use the academic-search agent to search across IACR, Google Scholar, Crossref, and CryptoBib databases and provide you with comprehensive, organized results.' <commentary>The user needs multi-platform academic search with organized results, which is exactly what this agent provides.</commentary></example> <example>Context: User wants recent papers in their field with citation information. user: 'Find me recent papers on blockchain consensus mechanisms with high citations.' assistant: 'Let me use the academic-search agent to search multiple academic platforms, focusing on recent publications with high citation counts and provide organized results with metadata.' <commentary>The user needs comprehensive search with specific criteria (recent, high citations), which matches this agent's multi-platform approach.</commentary></example>
-tools: Task, Bash, Glob, Grep, ExitPlanMode, Read, Edit, MultiEdit, Write, NotebookEdit, WebFetch, TodoWrite, WebSearch, BashOutput, KillBash, mcp__all-in-mcp__search-iacr-papers, mcp__all-in-mcp__download-iacr-paper, mcp__all-in-mcp__read-iacr-paper, mcp__all-in-mcp__search-cryptobib-papers, mcp__all-in-mcp__search-google-scholar-papers, mcp__all-in-mcp__search-crossref-papers, mcp__all-in-mcp__read-pdf
-model: sonnet
+description: Use this agent when you need to search for academic papers across multiple platforms and get comprehensive, well-organized results.
 color: orange
 ---
 

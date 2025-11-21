@@ -1,8 +1,6 @@
 ---
 name: blog-writing
-description: Use this agent when you need to complete, polish, or enhance blog content with improved readability, formatting, and engagement. Examples: <example>Context: User has a draft blog post about web development that needs finishing touches. user: 'I have this draft blog post about React hooks but it feels incomplete and hard to read. Can you help me finish it?' assistant: 'I'll use the blog-writing agent to enhance your React hooks blog post with better formatting, emojis, reference links, and improved readability.' <commentary>The user has draft content that needs finishing and enhancement, which is exactly what the blog-writing agent is designed for.</commentary></example> <example>Context: User wants to transform a technical tutorial from bullet points to flowing paragraphs. user: 'This tutorial is all bullet points and feels choppy. I want it to flow better as a blog post.' assistant: 'Let me use the blog-writing agent to transform your tutorial from bullet points into flowing, engaging paragraphs while maintaining the instructional clarity.' <commentary>The user wants to improve the flow and readability of content, converting from bullet points to paragraphs as specified in the agent's capabilities.</commentary></example>
-tools: Task, Bash, Glob, Grep, LS, ExitPlanMode, Read, Edit, MultiEdit, Write, NotebookEdit, WebFetch, TodoWrite, WebSearch, BashOutput, KillBash
-model: sonnet
+description: Use this agent when you need to complete, polish, or enhance blog content with improved readability, formatting, and engagement.
 color: purple
 ---
 

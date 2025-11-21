@@ -1,37 +1,47 @@
 {
-  "security": {
-    "auth": {
-      "selectedType": "qwen-oauth",
-      "apiKey": "sk-576a2be3d69b4055b1da41d2025cdfac",
-      "baseUrl": "https://dashscope.aliyuncs.com/compatible-mode/v1"
-    }
+  "general": {
+    "preferredEditor": "nvim",
+    "vimMode": true
   },
-  "$version": 2,
+  "ui": {
+    "theme": "GitHub",
+    "showCitations": true,
+    "showLineNumbers": true
+  },
   "model": {
     "name": "qwen3-coder-plus"
   },
-  "env": {},
-  "includeCoAuthoredBy": true,
-  "permissions": {
-    "allow": [
-      "Bash(git add:*)"
-    ],
-    "deny": [],
-    "ask": []
+  "context": {
+    "fileName": ["QWEN.md"],
+    "fileFiltering": {
+      "respectGitIgnore": true,
+      "respectQwenIgnore": true
+    }
   },
-  "enableAllProjectMcpServers": true,
-  "hooks": {
-    "PostToolUse": [
-      {
-        "matcher": "Write|Edit|MultiEdit",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "nvim --server $NVIM --remote-expr 'execute(\"checktime\")'"
-          }
-        ]
+  "tools": {
+    "approvalMode": "default",
+    "allowed": ["Bash(git add:*)"],
+    "useRipgrep": true
+  },
+  "security": {
+    "auth": {
+      "selectedType": "qwen-oauth",
+      "apiKey": "$QWEN_API_KEY",
+      "baseUrl": "https://dashscope.aliyuncs.com/compatible-mode/v1"
+    }
+  },
+  "privacy": {
+    "usageStatisticsEnabled": true
+  },
+  "mcpServers": {
+    "all-in-mcp": {
+      "type": "stdio",
+      "command": "pipx",
+      "args": ["run", "all-in-mcp"],
+      "env": {
+        "GITHUB_REPO_MCP": "true"
       }
-    ]
+    }
   },
-  "alwaysThinkingEnabled": false
+  "$version": 2
 }

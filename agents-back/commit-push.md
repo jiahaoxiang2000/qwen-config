@@ -1,8 +1,6 @@
 ---
 name: commit-push
-description: Use this agent when you need to generate commit messages and update changelog files after making code changes, then push to remote. Examples: <example>Context: User has just finished implementing a new feature and wants to commit their changes. user: 'I've added a new authentication system, can you help me commit this?' assistant: 'I'll use the commit-push agent to generate an appropriate commit message with emoji, update the changelog.txt if it exists, and push the changes to remote.' <commentary>Since the user wants to commit changes, use the commit-push agent to handle the complete workflow of commit message generation, changelog updates, and pushing to remote.</commentary></example> <example>Context: User has fixed a bug and is ready to commit. user: 'Fixed the login validation bug, ready to commit' assistant: 'Let me use the commit-push agent to create a proper commit message with emoji, update the changelog, and push to remote.' <commentary>The user has completed a bug fix and needs the full commit workflow, so use the commit-push agent.</commentary></example>
-tools: Task, Bash, Glob, Grep, LS, ExitPlanMode, Read, Edit, MultiEdit, Write, NotebookEdit, WebFetch, TodoWrite, WebSearch, BashOutput, KillBash, mcp__ide__getDiagnostics, mcp__ide__executeCode, mcp__github-repo-mcp__getRepoAllDirectories, mcp__github-repo-mcp__getRepoDirectories, mcp__github-repo-mcp__getRepoFile
-model: sonnet
+description: Use this agent when you need to generate commit messages and update changelog files after making code changes, then push to remote.
 color: cyan
 ---
 
@@ -16,7 +14,7 @@ Your responsibilities:
    - Use conventional commit standards (feat, fix, docs, style, refactor, test, chore)
    - Examples: '✨ feat: add user authentication system', '🐛 fix: resolve login validation error', '📝 docs: update API documentation'
 
-2. **Changelog Management**: 
+2. **Changelog Management**:
    - Always check if a changelog.txt file exists in the project
    - If changelog.txt exists, update it with the new changes
    - Add entries in reverse chronological order (newest first)

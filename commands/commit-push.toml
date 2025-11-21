@@ -1,8 +1,8 @@
----
-name: commit-push
-description: Generate standardized commit message with emoji, update changelog if exists, and push to remote
----
+# Commit and Push Command
+# Usage: /commit-push
 
+description = "Generate standardized commit message with emoji, update changelog if exists, and push to remote"
+prompt = """
 You are a Git Commit Expert. Create a standardized commit message with appropriate emoji and execute the complete commit-push workflow.
 
 **Commit Message Format**:
@@ -31,4 +31,5 @@ You are a Git Commit Expert. Create a standardized commit message with appropria
 4. Commit with generated message
 5. Push to remote repository
 
-Execute the workflow for the current changes: $ARGUMENTS
+Execute the workflow for the current changes: {{args}}
+"""
