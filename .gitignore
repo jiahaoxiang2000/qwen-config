@@ -1,0 +1,12 @@
+# Authentication and sensitive files
+google_accounts.json
+oauth_creds.json
+installation_id
+
+# Temporary files and logs
+tmp/
+todos/
+*.log
+
+# Specific sensitive files
+logs.json
